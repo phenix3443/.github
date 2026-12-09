@@ -1,0 +1,10 @@
+{
+  "title": ".github",
+  "description": "Default sponsorship links for phenix3443 repositories.",
+  "navigation": {
+    "Overview": "#overview",
+    "Sponsor page": "https://panghuli-studio.github.io/.github/sponsor/",
+    "Support": "#support"
+  },
+  "badges": []
+}
